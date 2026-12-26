@@ -556,3 +556,17 @@ select {
     text-align: center;
   }
 }
+.admin-nav-btn {
+  background-color: #111827;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.admin-nav-btn:hover {
+  background-color: #f97316;
+  color: white;
+}
