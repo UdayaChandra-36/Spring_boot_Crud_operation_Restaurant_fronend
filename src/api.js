@@ -8,5 +8,5 @@ const api = axios.create({
       ? "http://localhost:9394"
       : "https://spring-boot-restaurant-backend.onrender.com"),
 });
-
+console.log("Backend URL:", api.defaults.baseURL);
 export default api;

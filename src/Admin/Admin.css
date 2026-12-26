@@ -1,0 +1,373 @@
+/* =========================
+   ADMIN LAYOUT
+========================= */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+.admin-layout * {
+  box-sizing: border-box;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.admin-sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: #111827;
+  color: white;
+  padding: 30px 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.admin-sidebar h2 {
+  font-size: 23px;
+  color: #f97316;
+  margin-bottom: 40px;
+}
+
+.admin-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-sidebar nav a {
+  display: block;
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.admin-sidebar nav a:hover {
+  background: #374151;
+  color: white;
+}
+
+.admin-sidebar nav a.active {
+  background: #f97316;
+  color: white;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.admin-content {
+  flex: 1;
+  min-width: 0;
+  padding: 35px;
+}
+
+.admin-content h1 {
+  font-size: 32px;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.admin-subtitle {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.admin-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+}
+
+.admin-card-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.admin-card h2 {
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.admin-card p {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.admin-btn {
+  display: inline-block;
+  background: #f97316;
+  color: white;
+  padding: 12px 22px;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.admin-btn:hover {
+  background: #ea580c;
+  color: white;
+}
+
+.admin-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back-btn {
+  display: inline-block;
+  background: #111827;
+  color: white;
+  padding: 11px 18px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #f97316;
+  color: white;
+}
+
+.admin-delete-btn {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-delete-btn:hover {
+  background: #b91c1c;
+}
+
+/* =========================
+   STATISTICS
+========================= */
+
+.admin-stat {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #f97316;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 25px;
+}
+
+.admin-stat h2 {
+  font-size: 36px;
+  color: #f97316;
+  margin-bottom: 5px;
+}
+
+.admin-stat p {
+  color: #6b7280;
+}
+
+/* =========================
+   FORM AND TABLE CARDS
+========================= */
+
+.admin-form-card,
+.admin-table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.admin-form-card h2,
+.admin-table-card h2 {
+  margin-bottom: 20px;
+  color: #111827;
+  font-size: 23px;
+}
+
+/* =========================
+   RESTAURANT AND FOOD FORMS
+========================= */
+
+.admin-form,
+.food-item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-form label,
+.food-item-form label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.admin-form input,
+.admin-form select,
+.food-item-form input,
+.food-item-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  background: white;
+  color: #111827;
+  outline: none;
+  transition: 0.3s;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.food-item-form input:focus,
+.food-item-form select:focus {
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.12);
+}
+
+.admin-form button,
+.food-item-form button {
+  align-self: flex-start;
+  margin-top: 12px;
+}
+
+/* =========================
+   TABLES
+========================= */
+
+.food-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-table-card {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.admin-table th {
+  background: #111827;
+  color: white;
+  padding: 14px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.admin-table tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.admin-table tbody tr:hover {
+  background: #fff7ed;
+}
+
+/* =========================
+   SUCCESS AND ERROR MESSAGES
+========================= */
+
+.admin-success {
+  color: #15803d;
+  background: #dcfce7;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.admin-error {
+  color: #b91c1c;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    padding: 20px;
+  }
+
+  .admin-sidebar h2 {
+    margin-bottom: 20px;
+  }
+
+  .admin-content {
+    padding: 20px;
+  }
+
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form-card,
+  .admin-table-card {
+    padding: 18px;
+  }
+
+  .admin-content h1 {
+    font-size: 26px;
+  }
+
+  .admin-form button,
+  .food-item-form button {
+    width: 100%;
+  }
+}
